@@ -1,4 +1,29 @@
-<u><b>6/24/21</u></b> <br>
+<u><b>R, 6/24/21</u></b> <br>
+<b>Class Notes: </b><br>
++ Online "social media" ORCID, Society based directories, LinkedIn, ResearchGate, Google Scholar (claim your profile once you publish) <bR>
++ Command + A = highlight the whole webpage <br>
++ Excel <br>
+++ can split a line into multiple cells. Command + shift + down to select the data. Data tab > text to columns > fixed width -OR- deliminated >Next. <br>
+++ Scatter graph has #s on both x & y axis <br>
+++ Line graph X value treated as text label <br>
+++ dated & times can be combined by =B30+C30 <br>
+++ Pivot tables, drag data to correct row or value position. <br>
+++ Excel has function to convert between metrics, =convert(cell,from,to) e.g. =convert(B4,meter,feet) <br>
+++ Solver is an Excel add in, can be used to optimize the root mean square error (RMSE) <br>
++ RStudio & GitHub linking<br>
+++ Tools > Global options > Git/SVN (Version control software) > Creat RSA key<br>
+++ Give the PUBLIC key to GitHub<br>
+++ GitHub > Account > Settings > Put in the PUBLIC key <br>
+++ RStuduio # = comment flag, <- assignment command, command + enter will run a line <br>
+<br>
+<b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. </b> <br>
+
+<br>
+<br>
+
+
+
+<u><b>T, 6/22/21</u></b> <br>
 <b>Class Notes: </b>
 + Add dmkahler to depository <br>
 + Address comments on Wiki, promptly <br>
