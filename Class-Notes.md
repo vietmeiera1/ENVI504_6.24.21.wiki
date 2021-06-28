@@ -15,6 +15,7 @@
 ++ Give the PUBLIC key to GitHub<br>
 ++ GitHub > Account > Settings > Put in the PUBLIC key <br>
 ++ RStuduio # = comment flag, <- assignment command, command + enter will run a line <br>
+++ Code written in RStudio can be saved to GitHub by committing/pushing it. This is a good idea, as GitHub will save previous versions and can be very helpful when writing code if the current version stops working, can return to a previous one. GitHub also highlights changes in the code. <br>
 <br>
 <b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. </b> <br>
 
