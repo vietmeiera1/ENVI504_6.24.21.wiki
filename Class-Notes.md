@@ -6,7 +6,7 @@
 ++ can split a line into multiple cells. Command + shift + down to select the data. Data tab > text to columns > fixed width -OR- deliminated >Next. <br>
 ++ Scatter graph has #s on both x & y axis <br>
 ++ Line graph X value treated as text label <br>
-++ dated & times can be combined by =B30+C30 <br>
+++ dates & times can be combined, e.g. =B30+C30 <br>
 ++ Pivot tables, drag data to correct row or value position. <br>
 ++ Excel has function to convert between metrics, =convert(cell,from,to) e.g. =convert(B4,meter,feet) <br>
 ++ Solver is an Excel add in, can be used to optimize the root mean square error (RMSE) <br>
