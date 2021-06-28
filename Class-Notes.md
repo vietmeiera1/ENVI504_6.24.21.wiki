@@ -17,7 +17,8 @@
 ++ RStuduio # = comment flag, <- assignment command, command + enter will run a line <br>
 ++ Code written in RStudio can be saved to GitHub by committing/pushing it. This is a good idea, as GitHub will save previous versions and can be very helpful when writing code if the current version stops working, can return to a previous one. GitHub also highlights changes in the code. <br>
 <br>
-<b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. </b> <br>
+<b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. <br>
+++ Settings > repositories > click on collaberators > add some by searching their name</b> <br>
 
 <br>
 <br>
