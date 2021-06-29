@@ -1,3 +1,36 @@
+
+
+
+<u><b>T, 6/29/21</u></b> <br>
+<b>Class Notes: </b><br>
++ Commonly used statistical analysis: mean, st. dev, normalize data. <br>
+++ Normalizing data moves data so it is centered around 0 and has a st. dev. of 1. <br>
++ Multiple types of standard deviation: <br>
+++ Second moment equation, <br>
+++ 3rd moment equation (skewedness), + number means L skewed<br>
+++ 4th moment equation (kertosis = flatness of curve), value less than 1 makes graph pointy<br>
++ In excel <br>
+++ STDEV.P is for population<br>
+++ STDEV.S is for sample, that has been biased corrected, increases st. dev. by additional 1 sample. (1/n)-1 <br>
++ Data for analysis downloaded from Box folder <br>
+++ In RStudio, install packages "e1071" this package allows you to measure skewedness and kertosis <br>
+++ Install "tidyverse" <br>
+++ Find your working directory and set it as the same location as your data file <br>
+++ Library("readr") will let you use the code read_csv, where as RStudio is installed with read.csv which isnt as good as the next gen. <br>
+--- read_csv has an option called "skip" that will skip over the headers. <br>
+++ ls will list all the files <br>
+++ -a is an option for ls meaning all <br>
+++ cd will move you <br>
+++ adding an astriks will find all files starting with the same value, e.g. E* will find all files starting with E <br>
+++ setwd = set working directory <br>
+++ Where data ends up at is in the Environment and is the dataframe. <br>
+++ rm(data_test) will remove data <br>
+++ to enter a star hit shift on your keyboard followed by the number 8.<br>
++ When pushing RScript to GitHub must be in the folder that is linked to GitHub <br>
++ Standard deviation is not the same as standard error. This has to do with how well distributed the data is. <br> <br>
+<b>HMK: Make sure WIKI and repository is up to date </b>
+<br>
+<br>
 <u><b>R, 6/24/21</u></b> <br>
 <b>Class Notes: </b><br>
 + Online "social media" ORCID, Society based directories, LinkedIn, ResearchGate, Google Scholar (claim your profile once you publish) <bR>
@@ -19,12 +52,8 @@
 <br>
 <b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. <br>
 ++ Settings > repositories > click on collaberators > add some by searching their name</b> <br>
-
 <br>
 <br>
-
-
-
 <u><b>T, 6/22/21</u></b> <br>
 <b>Class Notes: </b>
 + Add dmkahler to depository <br>
@@ -44,10 +73,7 @@
 ++ $ will hold the value of a given row or column when placed in front, e.g. L$4
 ++ Can rename columns will specific names, e.g. L4 = mmin
 ++ Pivot tables = quick way to visualize data before more in-depth analysis <br>
-
-
-
-<b>HMK: Google Yourself </b> <br>
-https://www.google.com/search?client=firefox-b-1-d&q=Anna+Vietmeier 
 <br>
-https://www.google.com/search?client=firefox-b-1-d&q=%22anna+catherine+vietmeier%22
+<b>HMK: Google Yourself </b> <br>
+https://www.google.com/search?client=firefox-b-1-d&q=Anna+Vietmeier <br>
+https://www.google.com/search?client=firefox-b-1-d&q=%22anna+catherine+vietmeier%22 
