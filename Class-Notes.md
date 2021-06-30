@@ -33,7 +33,7 @@
 <br>
 <u><b>R, 6/24/21</u></b> <br>
 <b>Class Notes: </b><br>
-+ Online "social media" ORCID, Society based directories, LinkedIn, ResearchGate, Google Scholar (claim your profile once you publish) <bR>
++ Online "social media" ORCID, Society based directories, LinkedIn, ResearchGate, Google Scholar (claim your profile once you publish) <br>
 + Command + A = highlight the whole webpage <br>
 + Excel <br>
 ++ can split a line into multiple cells. Command + shift + down to select the data. Data tab > text to columns > fixed width -OR- deliminated >Next. <br>
