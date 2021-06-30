@@ -55,7 +55,7 @@
 <br>
 <br>
 <u><b>T, 6/22/21</u></b> <br>
-<b>Class Notes: </b>
+<b>Class Notes: </b> <br>
 + Add dmkahler to depository <br>
 + Address comments on Wiki, promptly <br>
 + Data  project will analyze the data (mean, st. dev., etc.), also include visualization of the data, linear model (eg trendline)<br>
