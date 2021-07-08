@@ -1,15 +1,15 @@
 <u><b>T, 7/6/21</u></b> <br>
 <br>
 
-•	Word formatting file 
-o	Greeking. All meaningless text. 
-•	Frontmatter
+* Word formatting file 
+> Greeking. All meaningless text. 
+•	Front matter
 o	Lines numbers (under layout, use continuous line numbers). Used in prep on manuscripts for publication. Easier for committee to read and comment. Most publishers will accept Microsoft word documents. 
 •	Library provides a “template”
-•	Formating annotations show you were spaces, carriage returns, and paragraphs are
+•	Formatting annotations show you were spaces, carriage returns, and paragraphs are
 •	Putting in a section break will change the way something looks, e.g. page numbers as roman numerals vs. numeric 
-•	Functon + Delter = delete thing to the right
-•	Page orientation can also be chaged through a section break
+•	Function + Delete = delete thing to the right
+•	Page orientation can also be changed through a section break
 
 Hmk: Word doc with formatting for dissertation upload to box, download R markdown data. <br><br>
 
