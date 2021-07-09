@@ -1,3 +1,41 @@
+<u><b>R, 7/8/21</u></b> <br>
+<br>
+Punch cards for early “computing”
+
+Fortran 77 and 92 used as programming language 
+
+Compiled = write program, send to compiler, translates program into assembly language for the computer, assembly language interpreted by the operating system
+
+Interpreted = write a command, the computer does the command. Basically interacting with the computer. 
+
+_ (underscore) = subscript
+^ = superscript 
+{} = everything within brackets 
+
+Filter, arrange, sort by features 
+Do a bar graph of cost of disasters, chose US or all of Europe “Total damages” 
+
+read_csv(“file.csv”, skip = 6, col_names = TRUE, col_types = "ciifffffcfffffccfffccnnfcccciiiiiiiiiiinnnn") 
+
+skip …. Skips the first 6 lines 
+col_names = TRUE ….column contains the name of the column
+col_types = ….tells them how to interpret the columns 
+
+
+
+Data project
+Using the plate format for raw data, will want to create loops that run each chunk
+
+Alternatively, can use the column format and rename each column row name, e.g. A1, A2, etc. To break about the column row names, can use the strsplit 
+Rename each column
+
+Will end up with a growth curve, will want to focus on the exponential phase to determine the doubling time. We have 8 replicates for each condition. 
+
+Write this as an RScript
+
+
+
+
 <u><b>T, 7/6/21</u></b> <br>
 <br>
 
