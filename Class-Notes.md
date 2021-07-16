@@ -22,6 +22,7 @@
 * Matrix = table of values that is connected, maybe a system of equations 
 * Ggbiplot() …eigen value
 * Every eigen value has an eigen vector 
+* PCA (Principle coordninate analysis plot) https://www.datacamp.com/community/tutorials/pca-analysis-r 
 * Each variable will give you a vector 
 * VI text editor built in. 
 * Anything that starts with a . is a hidden file 
