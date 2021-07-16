@@ -1,44 +1,71 @@
-<u><b>R, 7/8/21</u></b> <br>
-<br>
-Punch cards for early “computing”
+**<u>R, 7/15/21/<u>**
+* R is the coding language that is used in RStudio 
+* When updates happen, delete R and re-install R
+* Make sure RStudio is closed when you this. 
+* Will show you the new version of R
+* It also mentions hat is you are writing a paper, cite R 
+* There are also citations fo the packages witin R as well. 
+* Ceiling() …. Round up
+* Head() …. First couple rows of a document
+* Min() …lowest value
+* Max() …highest value
+* Hist() ….generates histogram of data 
+* Celing(max(hfp$spd)) … max speed for the data in this column, the ceiling of the value
+* : … colon operator increases by 1 
+* Coord_polr …make it a polar plot
+* Fct_rev() ….reverses the order the data is listed in 
+* Descrete value = can only take specific values, e.g. counting numbers
+* Continuous value = can take any number, e.g. real numbes, ratonal numbers 
+* Array = table of values 
+* Matrix = table of values that is connected, maybe a system of equations 
+* Ggbiplot() …eigen value
+* Every eigen value has an eigen vector 
+* Each variable will give you a vector 
+* VI text editor built in. 
+* Anything that starts with a . is a hidden file 
 
-Fortran 77 and 92 used as programming language 
 
-Compiled = write program, send to compiler, translates program into assembly language for the computer, assembly language interpreted by the operating system
-
-Interpreted = write a command, the computer does the command. Basically interacting with the computer. 
-
-_ (underscore) = subscript
-^ = superscript 
-{} = everything within brackets 
-
-Filter, arrange, sort by features 
-Do a bar graph of cost of disasters, chose US or all of Europe “Total damages” 
-
-read_csv(“file.csv”, skip = 6, col_names = TRUE, col_types = "ciifffffcfffffccfffccnnfcccciiiiiiiiiiinnnn") 
-
-skip …. Skips the first 6 lines 
-col_names = TRUE ….column contains the name of the column
-col_types = ….tells them how to interpret the columns 
-
-
-
-Data project
-Using the plate format for raw data, will want to create loops that run each chunk
-
-Alternatively, can use the column format and rename each column row name, e.g. A1, A2, etc. To break about the column row names, can use the strsplit 
-Rename each column
-
-Will end up with a growth curve, will want to focus on the exponential phase to determine the doubling time. We have 8 replicates for each condition. 
-
-Write this as an RScript
+<u>**T, 7/13/21**</u>
+* Encapsulated post script (EPS) will not pixilate… journals want this format 
+* Repeat for Heinz field, will adjust bins and wind speeds 
 
 
 
+<u><b>R, 7/8/21</u></b>
+* Punch cards for early “computing”
 
-<u><b>T, 7/6/21</u></b> <br>
-<br>
+* Fortran 77 and 92 used as programming language 
 
+* Compiled = write program, send to compiler, translates program into assembly language for the computer, assembly language interpreted by the operating system
+
+* Interpreted = write a command, the computer does the command. Basically interacting with the computer. 
+
+* _ (underscore) = subscript
+* ^ = superscript 
+* {} = everything within brackets 
+
+* Filter, arrange, sort by features 
+* Do a bar graph of cost of disasters, chose US or all of Europe “Total damages” 
+
+* read_csv(“file.csv”, skip = 6, col_names = TRUE, col_types = "ciifffffcfffffccfffccnnfcccciiiiiiiiiiinnnn") 
+
+* skip …. Skips the first 6 lines 
+* col_names = TRUE ….column contains the name of the column
+* col_types = ….tells them how to interpret the columns 
+
+
+
+* Data project
+* Using the plate format for raw data, will want to create loops that run each chunk
+
+* Alternatively, can use the column format and rename each column row name, e.g. A1, A2, etc. To break about the column row names, can use the strsplit 
+* Rename each column
+
+* Will end up with a growth curve, will want to focus on the exponential phase to determine the doubling time. We have 8 replicates for each condition. 
+
+* Write this as an RScript
+
+<u><b>T, 7/6/21</u></b>
 * Word formatting file 
 > Greeking. All meaningless text. 
 •	Front matter
