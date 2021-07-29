@@ -1,22 +1,22 @@
 **R Studio**<br>
 * Scatter plot <br>
-> ggplot(gc_7M, aes(x = Time, y = m7)) + geom_point(alpha=0.7, color = "blue") +
-  labs(x = "Time (Hours)", y = "OD600 (Log 10)") +
-  theme(axis.title = element_text(size = 15)) +
-  scale_x_continuous(breaks = seq(0, 28, by = 2)) +
-  scale_y_log10() +
-  ggtitle("AV1 in M63+A 30C 1:10 subculture") +
-  theme(plot.title = element_text(size = 16)) +
-  theme(plot.title = element_text(hjust = .5)) +
-  theme(panel.background = element_rect(fill = "white", colour = "black")) +
-  theme(aspect.ratio = 1) +
-  theme(
-    panel.grid.major.x = element_line(color = "grey80", linetype = "dashed"),
-    panel.grid.minor.x = element_line(colour = "grey85", linetype = "dashed"),
-  ) +
-  theme(axis.text = element_text(face = "plain", size = 12)) + 
-  geom_errorbar(aes(ymin=m7-sd, ymax=m7+sd), width=.1,
-                position=position_dodge(.9))
+> ggplot(gc_7M, aes(x = Time, y = m7)) + geom_point(alpha=0.7, color = "blue") +  
+  labs(x = "Time (Hours)", y = "OD600 (Log 10)") +  
+  theme(axis.title = element_text(size = 15)) +  
+  scale_x_continuous(breaks = seq(0, 28, by = 2)) +  
+  scale_y_log10() +  
+  ggtitle("AV1 in M63+A 30C 1:10 subculture") +  
+  theme(plot.title = element_text(size = 16)) +  
+  theme(plot.title = element_text(hjust = .5)) +  
+  theme(panel.background = element_rect(fill = "white", colour = "black")) +  
+  theme(aspect.ratio = 1) +  
+  theme(  
+    panel.grid.major.x = element_line(color = "grey80", linetype = "dashed"),  
+    panel.grid.minor.x = element_line(colour = "grey85", linetype = "dashed"),  
+  ) +  
+  theme(axis.text = element_text(face = "plain", size = 12)) +   
+  geom_errorbar(aes(ymin=m7-sd, ymax=m7+sd), width=.1,  
+                position=position_dodge(.9))  
 <br>
 * ggplot ...creates plot <br>
 * gc_7M is the dataset being used for the plot <br>
