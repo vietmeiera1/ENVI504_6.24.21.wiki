@@ -1,6 +1,29 @@
+**<u>WEEK 6</u>**
+
+<u>R, 7/29/21</u> <br>
+* Finish data project > due by friday morning 
+
+<u>T, 7/27/21</u>
+* Carissa Lecture on her thesis & r code to analyze weather station data for air quality in Allegheny county during COVID quarantine and prior to. 
+* Linear models
+* Fitting data to linear models
+* R squared values
+
+
+**<u>WEEK 5</u>**
+
+<u>R, 7/22/21 </u>
+* Worked on data projects 
+* Random number generator on R
+* Normal distributions
+
+<u>T, 7/20/21 </u>
+* Worked on data projects
+
+
 **<u>WEEK 4</u>**
 
-<u>R, 7/15/21/<u>
+<u>R, 7/15/21</u>
 * R is the coding language that is used in RStudio 
 * When updates happen, delete R and re-install R
 * Make sure RStudio is closed when you this. 
@@ -26,6 +49,8 @@
 * Each variable will give you a vector 
 * VI text editor built in. 
 * Anything that starts with a . is a hidden file 
+
+<br>
 <u>T, 7/13/21</u>
 * Encapsulated post script (EPS) will not pixilate… journals want this format 
 * Repeat for Heinz field, will adjust bins and wind speeds 
@@ -123,7 +148,7 @@ Hmk: Find data set for data project - Growth Curve data from platereader. Replic
 <br>
 <b>HMK: Send GitHub username to Pf., add him to repository, send where Wiki is. <br>
 ++ Settings > repositories > click on collaberators > add some by searching their name</b> <br>
-
+<br>
 <u>T, 6/22/21</u> 
 <b>Class Notes: </b> <br>
 + Add dmkahler to depository <br>
